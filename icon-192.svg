@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="36" fill="#0d4f90"></rect>
+  <circle cx="96" cy="78" r="34" fill="#4fc3f7"></circle>
+  <path d="M36 126c10 8 20 8 30 0s20-8 30 0 20 8 30 0 20-8 30 0" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"></path>
+  <path d="M36 146c10 8 20 8 30 0s20-8 30 0 20 8 30 0 20-8 30 0" fill="none" stroke="#b3e5fc" stroke-width="8" stroke-linecap="round"></path>
+  <text x="96" y="52" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#ffffff">H₂O</text>
+</svg>
